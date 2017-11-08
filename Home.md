@@ -48,7 +48,7 @@ un nombre négatif :
 ```javascript
 -2
 ```
-### Valeur booléenne
+### Booléenne
 il n'existe que deux valeurs booléennes différentes :
 * soit vrai
 ```javascript

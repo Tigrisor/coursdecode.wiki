@@ -49,20 +49,23 @@ un nombre négatif :
 -2
 ```
 ### Valeur booléenne
-il n'existe que deux valeurs booléennes différentes, soit vrai :
+il n'existe que deux valeurs booléennes différentes :
+* soit vrai
 ```javascript
 true
 ```
-soit faux
+* soit faux
 ```javascript
 false
 ```
 ## Variables
 ### Initialiser une variable
+On déclare une variable à l'aide du mot-clé **var**
 ```javascript
 var maVariable;
 ```
-### Affecter une valeur a une variable
+### Affecter une valeur à une variable
+On affecte une valeur à une variable avec **=**
 ```javascript
 maVariable = "une chaine de caractères";
 ```
@@ -73,6 +76,7 @@ var maVariable = "une chaine de caractères";
 ## Structures conditionelles (if et else)
 ### Condition simple
 Si la condition entre parenthèse est vraie, on exécute le code qui se trouve entre les accolades après le if.
+
 Si la condition est fausse, on n'exécute pas le code qui se trouve entre les accolades après le if.
 ```javascript
 if (condition) {
@@ -81,6 +85,7 @@ if (condition) {
 ```
 ### Condition avec alternative
 Si la condition entre parenthèse est vraie, on exécute le code qui se trouve entre les accolades après le if.
+
 Si la condition est fausse
 * on n'exécute pas le code qui se trouve entre les accolades après le if
 * on exécute le code qui se trouve entre les accolades après le else

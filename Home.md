@@ -4,7 +4,7 @@ Les commentaires servent a écrire des informations dans le code.
 Ils ne sont pas "lus" lors de l'exécution du programme.
 On peut aussi commenter du code lorsqu'on ne veut pas qu'il soit exécuté par le programme.
 ### Commenter une ligne
-Pour commenter une ligne, on place un double slash // au début
+Pour commenter une ligne, on place un double slash **//** au début
 ```javascript
 //ceci est une information importante pour comprendre mon code
 ```
@@ -12,7 +12,7 @@ Pour commenter une ligne, on place un double slash // au début
 //console.log("coucou");
 ```
 ### Commenter plusieurs lignes
-Pour commenter plusieurs lignes, on place un slash-étoile /* au début et un étoile-slash a la fin */
+Pour commenter plusieurs lignes, on place un slash-étoile **/*** au début et un étoile-slash a la fin ***/**
 ```javascript
 /*
 ceci est une information importante pour comprendre mon code
@@ -66,6 +66,10 @@ var maVariable;
 ```javascript
 maVariable = "une chaine de caractères";
 ```
+Pour gagner du temps, on peut déclarer une variable et lui affecter une valeur en une seule ligne au lieu de deux :
+```javascript
+var maVariable = "une chaine de caractères";
+```
 ## Structures conditionelles (if et else)
 ### Condition simple
 Si la condition entre parenthèse est vraie, on exécute le code qui se trouve entre les accolades après le if.
@@ -79,7 +83,7 @@ if (condition) {
 Si la condition entre parenthèse est vraie, on exécute le code qui se trouve entre les accolades après le if.
 Si la condition est fausse
 * on n'exécute pas le code qui se trouve entre les accolades après le if
-* exécute le code qui se trouve entre les accolades après le else
+* on exécute le code qui se trouve entre les accolades après le else
 ```javascript
 if (condition) {
     console.log("La condition est vraie");
@@ -87,3 +91,4 @@ if (condition) {
     console.log("La condition est fausse");
 }
 ```
+un else ne peut pas exister tout seul sans if.

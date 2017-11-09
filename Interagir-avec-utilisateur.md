@@ -8,7 +8,7 @@ Pour afficher quelque chose dans une fenêtre :
 ```javascript
 alert("Bonjour");
 ```
-## Demander quelque chose
+## Demander une information écrite
 Pour demander quelque chose que l'utilisateur devra taper :
 ```javascript
 var reponse = prompt("Quel est ton nom ?");
@@ -77,3 +77,29 @@ if (heure === 12) {
     console.log("Manger ! Manger ! MANGER !!!!");
 }
 ```
+
+## Poser une question "oui ou non"
+Pour poser une question à l'utilisateur, à laquelle il pourra répondre par oui ou par non, on utilise **confirm**
+
+```javascript
+var utilisateurAimeChats = confirm("tu aimes les chats ?");
+
+if (utilisateurAimeChats) {
+    console.log("Alors, voici un chat !");
+    console.log("\\    /\\\n )  ( ')\n(  /  )\n \\(__)|");
+}
+```
+confirm rend une valeur de type booléen :
+
+* Si l'utilisateur clique sur **OK**, dans la variable utilisateurAimeChats il y aura
+```javascript
+true
+```
+La confition dans le if sera vraie et on affichera un chat a l'utilisateur.
+
+* Si l'utilisateur clique sur **Annuler**, dans la variable utilisateurAimeChats il y aura :
+```javascript
+false
+```
+La confition dans le if sera fausse, on affichera rien du tout.
+

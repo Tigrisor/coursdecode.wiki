@@ -73,7 +73,7 @@ Pour gagner du temps, on peut déclarer une variable et lui affecter une valeur 
 ```javascript
 var maVariable = "une chaine de caractères";
 ```
-## Structures conditionelles (if et else)
+## Structures conditionelles (if, else, switch)
 ### Condition simple
 Si la condition entre parenthèse est vraie, on exécute le code qui se trouve entre les accolades après le if.
 
@@ -99,3 +99,4 @@ if (condition) {
 un else ne peut pas exister tout seul sans if.
 
 [[Exemples|Exemples Structures Conditionnelles]]
+### switch

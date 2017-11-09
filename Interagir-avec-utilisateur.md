@@ -34,8 +34,8 @@ Si on demande des valeurs numériques à l'utilisateur pour faire des calculs ou
 
 Dans cet exemple, je demande combien de bonbons a Jean-Guillaume, puis je demande combien de bonbons a Annie-Claude. Enfin je calcule le total et je l'affiche.
 ```javascript
-var nbBonbonsJeanGuillaume= prompt("Combien Jean-Guillaume a de bonbons ?");
-var nbBonbonsAnnieClaude= prompt("Combien Annie-Claude a de bonbons ?");
+var nbBonbonsJeanGuillaume = prompt("Combien Jean-Guillaume a de bonbons ?");
+var nbBonbonsAnnieClaude = prompt("Combien Annie-Claude a de bonbons ?");
 // je calcule le total
 var totalBonbons = nbBonbonsJeanGuillaume + nbBonbonsAnnieClaude;
 // j'affiche le total
@@ -46,8 +46,8 @@ Nous avons utilisé l'opérateur + avec deux chaînes de caractères "2" et "1".
 
 Pour que le programme fonctionne, il faut d'abord convertir le résultat rendu par prompt en nombre à l'aide de **Number**.
 ```javascript
-var nbBonbonsJeanGuillaume= Number(prompt("Combien Jean-Guillaume a de bonbons ?"));
-var nbBonbonsAnnieClaude= Number(prompt("Combien Annie-Claude a de bonbons ?"));
+var nbBonbonsJeanGuillaume = Number(prompt("Combien Jean-Guillaume a de bonbons ?"));
+var nbBonbonsAnnieClaude = Number(prompt("Combien Annie-Claude a de bonbons ?"));
 // je calcule le total
 var totalBonbons = nbBonbonsJeanGuillaume + nbBonbonsAnnieClaude;
 // j'affiche le total
@@ -59,9 +59,8 @@ Autre exemple, dans ce programme je demande à l'utilisateur l'heure qu'il est. 
 ```javascript
 var heure = prompt("Quel heure est-il ?");
 
-if(heure === 12)
-{
-console.log("Manger ! Manger ! MANGER !!!!");
+if (heure === 12) {
+    console.log("Manger ! Manger ! MANGER !!!!");
 }
 ```
 Même si l'utilisateur répond 12, le message ne s'affichera pas car dans la variable heure il y a :
@@ -74,8 +73,7 @@ Pour que le programme fonctionne il faut d'abord convertir la réponse de l'util
 ```javascript
 var heure = Number(prompt("Quel heure est-il ?"));
 
-if(heure === 12)
-{
-console.log("Manger ! Manger ! MANGER !!!!");
+if (heure === 12) {
+    console.log("Manger ! Manger ! MANGER !!!!");
 }
 ```

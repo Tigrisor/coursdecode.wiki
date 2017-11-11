@@ -1,4 +1,3 @@
-# Exemples avec Structures Conditionnelles
 ## Exemples avec une seule condition
 ### Condition simple
 Si il fait beau, je vais à la plage.

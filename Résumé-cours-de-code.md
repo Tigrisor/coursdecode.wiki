@@ -123,7 +123,7 @@ On peut utiliser les opérateurs suivants :
 |!==   |différent   |
 |&&   |et|
 |&#124;&#124;   |ou|
-|&#124;&#124;   |non|
+|! |non|
 
 Voici une expression qui produit la valeur booléenne true
 ```javascript

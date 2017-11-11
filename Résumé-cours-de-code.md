@@ -1,4 +1,3 @@
-### Cours de code
 ## Les commentaires
 Les commentaires servent a écrire des informations dans le code.
 Ils ne sont pas "lus" lors de l'exécution du programme.

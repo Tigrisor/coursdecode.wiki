@@ -10,7 +10,7 @@ var jePeuxFaireUnRhumCoca = jaiDuRhum && jaiDuCoca;
 ```
 
 ## Opérateur logique || (ou)
-On utilise l'opérateur logique "ou" lorsque l'on veut qu'au moins un chose sur deux soit vraie pour que le résultat de l'expression soit vrai.
+On utilise l'opérateur logique "ou" lorsque l'on veut qu'au moins une chose sur deux soit vraie pour que le résultat de l'expression soit vrai.
 
 ```javascript
 var onEstSamedi = confirm("est-ce qu'on est samedi ?");

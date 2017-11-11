@@ -1,4 +1,3 @@
-# Intéragir avec l'utilisateur
 ## Afficher quelque chose
 Pour afficher quelque chose dans la console :
 ```javascript

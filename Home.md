@@ -73,6 +73,68 @@ Pour gagner du temps, on peut déclarer une variable et lui affecter une valeur 
 ```javascript
 var maVariable = "une chaine de caractères";
 ```
+## Les expressions
+Une **expression** est un morceau de code qui produit une **valeur**. On crée une expression en combinant des **variables**, des **valeurs** et des **opérateurs**. Toute expression produit une **valeur** et correspond à un certain **type**. Le calcul de la valeur d'une expression s'appelle **l'évaluation**. Lors de l'évaluation d'une expression, les variables sont remplacées par leur valeur.
+### Expression numérique
+On peut utiliser les opérateurs suivants :
+
+|Opérateur|Action|
+|---|---|
+|+   |addition  |
+|-   |soustraction   |
+|*   |multiplication   |
+|/   |division   |
+|%   |modulo (reste de la division entière)   |
+
+Voilà une expression qui, une fois évaluée va produire une valeur numérique, 13.
+Cette expression combine une variable, des valeurs et des opérateurs.
+```javascript
+var a = 3;
+a+2*5;
+```
+Si on ajoute des parenthèses, le programme calculera d'abord ce qui se trouve entre les parenthèses.
+l'expression produira maintenant la valeur 25.
+```javascript
+var a = 3;
+(a+2)*5;
+```
+### Expression produisant une chaîne de caractère
+
+On peut utiliser l'opérateur suivant :
+
+|Opérateur|Action|
+|---|---|
+|+   |concaténation  |
+
+Cette expression produit une valeur qui est une chaîne de caractère : "abracadabra"
+```javascript
+var a = "abra";
+a+"cadabra";
+```
+### Expression booléenne
+On peut utiliser les opérateurs suivants :
+
+|Opérateur|Action|
+|---|---|
+|>   |supérieur|
+|<   |inférieur|
+|>=   |supérieur ou égal|
+|<=  |inférieur ou égal   |
+|===   |égal   |
+|!==   |différent   |
+|&&   |et|
+|&#124;&#124;   |ou|
+|&#124;&#124;   |non|
+
+Voici une expression qui produit la valeur booléenne true
+```javascript
+var ageDuCapitaine = 26;
+var ilFaitBeau = true;
+var aujourdhui = "dimanche";
+
+ageDuCapitaine < 35 && ilFaitBeau && aujourdhui==="dimanche";
+```
+
 ## Structures conditionelles (if, else, switch)
 ### Condition simple
 Si la condition entre parenthèse est vraie, on exécute le code qui se trouve entre les accolades après le if.
@@ -99,4 +161,22 @@ if (condition) {
 un else ne peut pas exister tout seul sans if.
 
 [[Exemples|Exemples Structures Conditionnelles]]
-### switch
+
+### Le switch
+
+Lorsqu'on veux exécuter du code selon la valeur d'une expression. 
+Ne fonctionne qu'avec des égalités.
+
+```javascript
+switch (expression) {
+case valeur1:
+    // instructions exécutées quand expression vaut valeur1
+    break;
+case valeur2:
+    // instructions exécutées quand expression vaut valeur2
+    break;
+...
+default:
+    // instructions exécutées quand aucune des valeurs ne correspond
+}
+```

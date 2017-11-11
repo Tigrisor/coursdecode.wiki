@@ -86,7 +86,7 @@ var utilisateurAimeChats = confirm("tu aimes les chats ?");
 
 if (utilisateurAimeChats) {
     console.log("Alors, voici un chat !");
-    console.log("\\    /\\\n )  ( ')\n(  /  )\n \\(__)|");
+    console.log("\n\\    /\\\n )  ( ')\n(  /  )\n \\(__)|");
 }
 ```
 confirm rend une valeur de type booléen :

@@ -2,11 +2,11 @@
 On utilise l'opérateur logique "et" lorsque l'on veut que deux choses soient vraies pour que le résultat de l'expression soit vrai.
 
 ```javascript
-var ilsOntDeLaPate = confirm("vous avez de la pâte ?");
-var ilsOntDuSucre = confirm("vous avez du sucre ?");
+var jaiDuRhum= confirm("Est-ce que j'ai du rhum ?");
+var jaiDuCoca= confirm("Est-ce que j'ai du coca ?");
 
-// ils peuvent faire une crêpe au sucre si ils ont de la pâte et si ils ont du sucre
-var ilsPeuventFaireUneCrepeAuSucre = ilsOntDeLaPate && ilsOntDuSucre;
+// je peux faire un rhum-coca si j'ai du rhum et si j'ai du coca
+var jePeuxFaireUnRhumCoca = jaiDuRhum && jaiDuCoca;
 ```
 
 ## Opérateur logique || (ou)

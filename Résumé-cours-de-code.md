@@ -58,13 +58,13 @@ true
 false
 ```
 ## Variables
-### Initialiser une variable
-On déclare une variable à l'aide du mot-clé **var**
+### Déclarer une variable
+On **déclare** une variable à l'aide du mot-clé **var**
 ```javascript
 var maVariable;
 ```
 ### Affecter une valeur à une variable
-On affecte une valeur à une variable avec **=**
+On **affecte** une valeur à une variable avec **=**
 ```javascript
 maVariable = "une chaine de caractères";
 ```
@@ -73,7 +73,11 @@ Pour gagner du temps, on peut déclarer une variable et lui affecter une valeur 
 var maVariable = "une chaine de caractères";
 ```
 ## Les expressions
-Une **expression** est un morceau de code qui produit une **valeur**. On crée une expression en combinant des **variables**, des **valeurs** et des **opérateurs**. Toute expression produit une **valeur** et correspond à un certain **type**. Le calcul de la valeur d'une expression s'appelle **l'évaluation**. Lors de l'évaluation d'une expression, les variables sont remplacées par leur valeur.
+Une **expression** est un morceau de code qui produit une **valeur**.  
+On crée une expression en combinant des **variables**, des **valeurs** et des **opérateurs**.  
+Toute expression produit une **valeur** et correspond à un certain **type**.  
+Le calcul de la valeur d'une expression s'appelle **l'évaluation**.  
+Lors de l'évaluation d'une expression, les variables sont remplacées par leur valeur.
 ### Expression numérique
 On peut utiliser les opérateurs suivants :
 

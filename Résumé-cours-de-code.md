@@ -133,7 +133,8 @@ var aujourdhui = "dimanche";
 
 ageDuCapitaine < 35 && ilFaitBeau && aujourdhui==="dimanche";
 ```
-[[Exemples|Exemples d'expressions booléennes]]
+[[Exemples|Exemples d'expressions booléennes]]  
+[[Exercices|Exercices sur les expressions booléennes]]
 
 ## Structures conditionelles (if, else, switch)
 ### Condition simple

@@ -28,7 +28,7 @@ On utilise l'opérateur logique "non" lorsque l'on veut que quelque chose soit f
 ```javascript
 var elleABu = confirm("tu as bu ?");
 
-// elle peut conduit si elle n'a pas bu
+// elle peut conduit si elle n'a PAS bu
 var ellePeutConduire = !elleABu;
 ```
 

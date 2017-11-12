@@ -161,7 +161,8 @@ if (condition) {
 ```
 un else ne peut pas exister tout seul sans if.
 
-[[Exemples|Exemples Structures Conditionnelles]]
+[[Exemples|Exemples Structures Conditionnelles]]  
+[[Exemples|Exercices sur les structures conditionnelles]]
 
 ### Le switch
 

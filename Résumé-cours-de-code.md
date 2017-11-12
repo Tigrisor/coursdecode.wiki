@@ -129,9 +129,9 @@ Voici une expression qui produit la valeur booléenne true
 ```javascript
 var ageDuCapitaine = 26;
 var ilFaitBeau = true;
-var aujourdhui = "dimanche";
+var aujourdhui = "lundi";
 
-ageDuCapitaine < 35 && ilFaitBeau && aujourdhui==="dimanche";
+ageDuCapitaine < 35 && ilFaitBeau || aujourdhui==="dimanche";
 ```
 [[Exemples|Exemples d'expressions booléennes]]  
 [[Exercices|Exercices sur les expressions booléennes]]

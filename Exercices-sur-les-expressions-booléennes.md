@@ -62,9 +62,3 @@ Enfin, afficher le résultat de cette expression booléenne.
 
 ![Joey](https://media.giphy.com/media/DZ3aqBIOt9Uqc/giphy.gif)
 
-## Allons au Central Perk
-
-Monica et Chandler veulent aller au Central Perk.  
-Ils demandent à leurs quatre amis Rachel, Phoebe, Joey, Ross si ils veulent venir avec eux.
-
-Faire un programme qui demande à chacun des quatre amis s'il vient ou pas, et qui affiche le nombre total d'amis qui iront au Central Perk.

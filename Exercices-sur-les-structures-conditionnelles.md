@@ -14,6 +14,8 @@ var dateFinCommande = 20171130;
 
 ```
 
+![money](http://www.hyprocure.com/wp-content/uploads/2017/05/money6.png)
+
 ## The hand of god
 
 Le problème du programme écrit précédemment, c'est qu'il est vraiment rigide.  
@@ -22,7 +24,7 @@ Ca serait bien si une personne pouvait attribuer une offre même si sa date de p
 
 Modifier le programme précédent pour qu'en plus de la date de publication,il demande le nom de la personne voulant attribuer l'offre.  
 Si le nom est égal a Stella, peut importe les dates, le programme nous dira qu'on peut attribuer l'offre au produit.
-
+![handOfGod](https://vignette.wikia.nocookie.net/wikiality/images/8/82/HandOfGod.jpg/revision/latest?cb=20070212163715)
 ## Le Central Perk
 
 Monica et Chandler veulent aller au Central Perk.  

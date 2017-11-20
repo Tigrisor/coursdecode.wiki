@@ -1,3 +1,5 @@
+Lien vers l'IDE Brackets : [http://brackets.io/](Brackets)
+
 ## I got the Flous
 
 Dans Flous, on ne peut attribuer une offre a une commande que si la date de publication de l'offre est comprise entre la date de début de la commande et sa date de fin.

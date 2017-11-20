@@ -4,7 +4,7 @@ Lien vers l'IDE Brackets : [Brackets](http://brackets.io/)
 
 Dans Flous, on ne peut attribuer une offre a une commande que si la date de publication de l'offre est comprise entre la date de début de la commande et sa date de fin.
 
-Ecrire un programme qui demande la date de publication d'une offre (on rentrera la réponse sous forme aaaammjj) et qui affiche si on peut ou pas attribuer cette offre a notre produit flous qui commence le premier novembre 2017 et qui fini le 30 novembre 2017.
+Ecrire un programme qui demande la date de publication d'une offre (on rentrera la réponse sous forme aaaammjj) et qui affiche si on peut ou pas attribuer cette offre à notre commande flous qui commence le premier novembre 2017 et qui fini le 30 novembre 2017.
 
 Vous pouvez vous baser sur le code ci dessous :
 

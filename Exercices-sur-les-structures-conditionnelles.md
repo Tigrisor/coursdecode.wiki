@@ -22,9 +22,11 @@ Le problème du programme écrit précédemment, c'est qu'il est vraiment rigide
 Beaucoup trop rigide. Après tout une règle, c'est fait pour être transgressé quand c'est vraiment justifié, non ?
 Ca serait bien si une personne pouvait attribuer une offre même si sa date de publication n'est pas comprise entre la date de début de la commande et sa date de fin. Et pourquoi pas Stella ?
 
-Modifier le programme précédent pour qu'en plus de la date de publication,il demande le nom de la personne voulant attribuer l'offre.  
+Modifier le programme précédent pour qu'en plus de la date de publication, il demande le nom de la personne voulant attribuer l'offre.  
 Si le nom est égal a Stella, peut importe les dates, le programme nous dira qu'on peut attribuer l'offre au produit.
+
 ![handOfGod](https://vignette.wikia.nocookie.net/wikiality/images/8/82/HandOfGod.jpg/revision/latest?cb=20070212163715)
+
 ## Le Central Perk
 
 Monica et Chandler veulent aller au Central Perk.  

@@ -1,4 +1,4 @@
-Lien vers l'IDE Brackets : [http://brackets.io/](Brackets)
+Lien vers l'IDE Brackets : [Brackets](http://brackets.io/)
 
 ## I got the Flous
 

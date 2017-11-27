@@ -40,7 +40,8 @@ Faire un programme qui demande à chacun des quatre amis s'il vient ou pas, et q
 
 ## Les Yankees
 
-Chandler a gagné deux place pour le match des Yankees, l'équipe de baseball de new york.  
+Chandler a gagné deux place pour le match des Yankees, l'équipe de baseball de new york. 
+Mais qui sera la personne qui l'accompagnera ?   
 Après avoir réfléchi il a décidé de demander d'abord a son ami Joey son ami.  
 Si celui-ci ne veut pas venir il demandera à Ross qui est fan des Yankees.  
 Et si Ross ne veut pas venir alors il demandera a Monica avec qui il est en couple.  

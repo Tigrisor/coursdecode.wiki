@@ -186,3 +186,20 @@ default:
     // instructions exécutées quand aucune des valeurs ne correspond
 }
 ```
+
+## Les boucles
+### La boucle while
+Pour exécuter du code tant qu'une condition est vraie.
+```javascript
+while (condition) {
+    // instructions exécutées tant que la condition est vérifiée
+}
+```
+
+### La boucle for
+Lorsqu'on veut exécuter du code un nombre de fois déterminé.
+```javascript
+for (initialisation; condition; étape) {
+    // instruction executées tant que la condition est vérifiée
+}
+```

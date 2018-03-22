@@ -1,4 +1,4 @@
-# Friends of javascript
+# Friends of JavaScript
 ![Friends](http://static5.businessinsider.com/image/4fe22b476bb3f7ea1b00000b-506-253/you-cant-always-trust-your-friends-money-advice.jpg)
 
 ## Breakfast

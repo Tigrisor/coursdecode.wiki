@@ -75,3 +75,25 @@ while(i<10)
 }
 console.log(maChaine);
 ```
+
+### 8
+```javascript
+var i=0;
+while(i<10)
+{
+    maChaine = maChaine + ',' + i;
+    i=i+2;
+}
+console.log(maChaine);
+```
+
+### 9
+```javascript
+var i=10;
+while(i>0)
+{
+    maChaine = maChaine + ',' + i;
+    i--;
+}
+console.log(maChaine);
+```

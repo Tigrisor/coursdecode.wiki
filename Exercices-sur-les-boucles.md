@@ -97,3 +97,57 @@ while(i>0)
 }
 console.log(maChaine);
 ```
+
+### 10
+```javascript
+var i=0;
+while(i<5)
+{
+    console.log(i);
+    console.log(i*2);
+    i++;
+}
+```
+
+### 10
+```javascript
+var i=0;
+while(i<4)
+{
+    console.log(i);
+    console.log(i*2);
+}
+```
+
+### 11
+```javascript
+var i=0;
+var monBooleen = true;
+while(i<5)
+{
+    if(monBooleen)
+    {
+        console.log("Coucou !");
+    }
+    i++;
+}
+```
+
+### 11
+```javascript
+var i=0;
+var monBooleen = true;
+while(i<5)
+{
+    if(monBooleen)
+    {
+        console.log("Coucou !");
+    }
+    else
+    {
+        console.log("Salut !");
+    }
+    monBooleen = !monBooleen;
+    i++;
+}
+```

@@ -1,0 +1,77 @@
+
+Déterminer ce qu'affiche chaque programme ci-dessous
+
+### 1
+```javascript
+var i=0;
+while(i<5)
+{
+    console.log(i);
+    i++;
+}
+```
+
+### 2
+```javascript
+var i=0;
+while(i<10)
+{
+    console.log(i);
+    i=i+2;
+}
+```
+
+### 3
+```javascript
+var i=5;
+while(i<10)
+{
+    console.log(i);
+    i++;
+}
+```
+
+### 4
+```javascript
+var i=10;
+while(i>0)
+{
+    console.log(i);
+    i--;
+}
+```
+
+### 5
+```javascript
+var maChaine = '';
+var i=0;
+while(i<5)
+{
+    maChaine = maChaine + ' ' + i;
+    i++;
+}
+console.log(maChaine);
+```
+
+### 6
+```javascript
+var maChaine = '';
+var i=0;
+while(i<5)
+{
+    maChaine = i + ' 'maChaine;
+    i++;
+}
+console.log(maChaine);
+```
+
+### 7
+```javascript
+var i=0;
+while(i<10)
+{
+    maChaine = maChaine + ',' + i;
+    i=i+2;
+}
+console.log(maChaine);
+```

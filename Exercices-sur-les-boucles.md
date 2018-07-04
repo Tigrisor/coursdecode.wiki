@@ -59,7 +59,7 @@ var maChaine = '';
 var i=0;
 while(i<5)
 {
-    maChaine = i + ' 'maChaine;
+    maChaine = i + ' ' + maChaine;
     i++;
 }
 console.log(maChaine);

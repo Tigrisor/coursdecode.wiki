@@ -77,18 +77,6 @@ while(i<10)
 console.log(maChaine);
 ```
 
-### 8
-```javascript
-var maChaine = '';
-var i=0;
-while(i<10)
-{
-    maChaine = maChaine + ',' + i;
-    i=i+2;
-}
-console.log(maChaine);
-```
-
 ### 9
 ```javascript
 var maChaine = '';
@@ -136,6 +124,18 @@ while(i<5)
 }
 ```
 
+### 12.a
+```javascript
+var monBooleen = true;
+var i=0;
+while(i<5)
+{
+    console.log(monBooleen);
+    monBooleen = !monBooleen;
+    i++;
+}
+```
+
 ### 13
 ```javascript
 var monBooleen = true;
@@ -154,3 +154,4 @@ while(i<5)
     i++;
 }
 ```
+

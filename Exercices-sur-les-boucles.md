@@ -112,7 +112,7 @@ while(i<5)
 }
 ```
 
-### 10
+### 11
 ```javascript
 var i=0;
 while(i<4)
@@ -122,7 +122,7 @@ while(i<4)
 }
 ```
 
-### 11
+### 12
 ```javascript
 var monBooleen = true;
 var i=0;
@@ -136,7 +136,7 @@ while(i<5)
 }
 ```
 
-### 11
+### 13
 ```javascript
 var monBooleen = true;
 var i=0;

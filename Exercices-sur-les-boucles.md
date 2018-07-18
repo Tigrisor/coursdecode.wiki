@@ -1,6 +1,8 @@
 
 Déterminer ce qu'affiche chaque programme ci-dessous
 
+## Boucle while
+
 ### 1
 ```javascript
 var i=0;
@@ -166,3 +168,150 @@ while(i>0)
 }
 ```
 
+## Boucle for
+
+### 1
+```javascript
+for(var i=0;i<5;i++;)
+{
+    console.log(i);
+}
+```
+
+### 2
+```javascript
+for(var i=0;i<10;i=i+2)
+{
+    console.log(i);
+}
+```
+
+### 3
+```javascript
+for(var i=5;i<10;i++)
+{
+    console.log(i);
+}
+```
+
+### 4
+```javascript
+for(var i=10;i>0;i--)
+{
+    console.log(i);
+}
+```
+
+### 5
+```javascript
+var maChaine = '';
+
+for(var i=0;i<5;i++)
+{
+    maChaine = maChaine + ' ' + i;
+}
+console.log(maChaine);
+```
+
+### 6
+```javascript
+var maChaine = '';
+
+for(var i=0;i<5;i++)
+{
+    maChaine = i + ' ' + maChaine;
+}
+console.log(maChaine);
+```
+
+### 7
+```javascript
+var maChaine = '';
+
+for(var i=0;i<10;i=i+2;)
+{
+    maChaine = maChaine + ',' + i;
+}
+console.log(maChaine);
+```
+
+### 8
+```javascript
+var maChaine = '';
+
+for(var i=10;i>0;i--)
+{
+    maChaine = maChaine + ',' + i;
+}
+console.log(maChaine);
+```
+
+### 9
+```javascript
+for(var i=0;i<5;i++)
+{
+    console.log(i);
+    console.log(i*i);
+}
+```
+
+### 10
+```javascript
+var i=0;
+for(i<4)
+{
+    console.log(i);
+    console.log(i*2);
+}
+```
+
+### 11
+```javascript
+var monBooleen = true;
+
+for(var i=0;i<5;i++)
+{
+    if(monBooleen)
+    {
+        console.log("Coucou !");
+    }    
+}
+```
+
+### 12
+```javascript
+var monBooleen = true;
+
+for(var i=0;i<5;i++)
+{
+    console.log(monBooleen);
+    monBooleen = !monBooleen;    
+}
+```
+
+### 13
+```javascript
+var monBooleen = true;
+
+for(var i=0;i<5;i++)
+{
+    if(monBooleen)
+    {
+        console.log("Coucou !");
+    }
+    else
+    {
+        console.log("Salut !");
+    }
+    monBooleen = !monBooleen;    
+}
+```
+
+### 14
+```javascript
+for(var i=10;i>0;i--)
+{   
+    console.log('i');    
+    i--;
+}
+```

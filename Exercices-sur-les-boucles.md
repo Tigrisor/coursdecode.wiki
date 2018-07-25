@@ -172,7 +172,7 @@ while(i>0)
 
 ### 1
 ```javascript
-for(var i=0;i<5;i++;)
+for(var i=0;i<6;i++;)
 {
     console.log(i);
 }
@@ -180,7 +180,7 @@ for(var i=0;i<5;i++;)
 
 ### 2
 ```javascript
-for(var i=0;i<10;i=i+2)
+for(var i=0;i<15;i=i+3)
 {
     console.log(i);
 }
@@ -188,7 +188,7 @@ for(var i=0;i<10;i=i+2)
 
 ### 3
 ```javascript
-for(var i=5;i<10;i++)
+for(var i=10;i<15;i++)
 {
     console.log(i);
 }
@@ -196,7 +196,7 @@ for(var i=5;i<10;i++)
 
 ### 4
 ```javascript
-for(var i=10;i>0;i--)
+for(var i=8;i>0;i--)
 {
     console.log(i);
 }
@@ -206,9 +206,9 @@ for(var i=10;i>0;i--)
 ```javascript
 var maChaine = '';
 
-for(var i=0;i<5;i++)
+for(var i=0;i<4;i++)
 {
-    maChaine = maChaine + ' ' + i;
+    maChaine = maChaine + ',' + i;
 }
 console.log(maChaine);
 ```
@@ -217,9 +217,9 @@ console.log(maChaine);
 ```javascript
 var maChaine = '';
 
-for(var i=0;i<5;i++)
+for(var i=0;i<6;i++)
 {
-    maChaine = i + ' ' + maChaine;
+    maChaine = i + ':' + maChaine;
 }
 console.log(maChaine);
 ```
@@ -228,9 +228,10 @@ console.log(maChaine);
 ```javascript
 var maChaine = '';
 
-for(var i=0;i<10;i=i+2;)
+for(var i=0;i<8;i=i+2;)
 {
-    maChaine = maChaine + ',' + i;
+    maChaine = maChaine + ' ';
+    maChaine = maChaine + i;
 }
 console.log(maChaine);
 ```
@@ -241,14 +242,15 @@ var maChaine = '';
 
 for(var i=10;i>0;i--)
 {
-    maChaine = maChaine + ',' + i;
+    maChaine = maChaine + ' ';
+    maChaine = maChaine + i;
 }
 console.log(maChaine);
 ```
 
 ### 9
 ```javascript
-for(var i=0;i<5;i++)
+for(var i=0;i<6;i++)
 {
     console.log(i);
     console.log(i*i);
@@ -258,7 +260,7 @@ for(var i=0;i<5;i++)
 ### 10
 ```javascript
 var i=0;
-for(i<4)
+for(var i=0;i<6;i+1)
 {
     console.log(i);
     console.log(i*2);

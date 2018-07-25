@@ -273,9 +273,9 @@ var monBooleen = true;
 
 for(var i=0;i<5;i++)
 {
-    if(monBooleen)
+    if(!monBooleen)
     {
-        console.log("Coucou !");
+        console.log("Hello!");
     }    
 }
 ```
@@ -299,11 +299,11 @@ for(var i=0;i<5;i++)
 {
     if(monBooleen)
     {
-        console.log("Coucou !");
+        console.log("Hello !");
     }
     else
     {
-        console.log("Salut !");
+        console.log("Hi !");
     }
     monBooleen = !monBooleen;    
 }
@@ -314,6 +314,14 @@ for(var i=0;i<5;i++)
 for(var i=10;i>0;i--)
 {   
     console.log('i');    
-    i--;
+}
+```
+
+### 15
+```javascript
+for(var i=0;i<7;i++)
+{   
+    console.log(i);    
+    i++;
 }
 ```
